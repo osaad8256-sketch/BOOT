@@ -1,0 +1,17 @@
+# Sensitive account credentials
+accounts.txt
+.env
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
